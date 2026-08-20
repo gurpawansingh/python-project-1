@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Expense Tracker</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6fb;
+            color: #333;
+        }
+
+        nav {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            padding: 18px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            color: white;
+            font-size: 24px;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 25px;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .nav-links .active {
+            border-bottom: 2px solid white;
+            padding-bottom: 5px;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 900px;
+            margin: 60px auto;
+        }
+
+        .about-box {
+            background: white;
+            padding: 45px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+        }
+
+        .about-box h1 {
+            font-size: 38px;
+            margin-bottom: 15px;
+        }
+
+        .about-box > p {
+            color: #777;
+            line-height: 1.7;
+            margin-bottom: 35px;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .feature {
+            background: #f7f8ff;
+            padding: 25px;
+            border-radius: 15px;
+        }
+
+        .feature h3 {
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+
+        .feature p {
+            color: #666;
+            line-height: 1.5;
+        }
+
+        .developer {
+            margin-top: 35px;
+            padding: 25px;
+            border-radius: 15px;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+        }
+
+        .developer h2 {
+            margin-bottom: 10px;
+        }
+
+        @media (max-width: 700px) {
+
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .nav-links {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .features {
+                grid-template-columns: 1fr;
+            }
+
+            .about-box {
+                padding: 25px;
+            }
+
+            .about-box h1 {
+                font-size: 30px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <a href="/" class="logo">💰 ExpenseTracker</a>
+
+    <div class="nav-links">
+        <a href="/">Dashboard</a>
+        <a href="/expenses">Expenses</a>
+        <a href="/add-expense">Add Expense</a>
+        <a href="/about" class="active">About</a>
+    </div>
+</nav>
+
+<div class="container">
+
+    <div class="about-box">
+
+        <h1>About Expense Tracker</h1>
+
+        <p>
+            Expense Tracker is a simple web application designed to help
+            users record, monitor, and manage their daily expenses.
+            It provides an easy way to keep track of spending and view
+            all expenses in one organized dashboard.
+        </p>
+
+        <div class="features">
+
+            <div class="feature">
+                <h3>💰 Track Expenses</h3>
+                <p>
+                    Add your daily expenses quickly and easily.
+                </p>
+            </div>
+
+            <div class="feature">
+                <h3>📊 View History</h3>
+                <p>
+                    See all your recorded expenses in one place.
+                </p>
+            </div>
+
+            <div class="feature">
+                <h3>🧮 Automatic Total</h3>
+                <p>
+                    Your total spending is automatically calculated.
+                </p>
+            </div>
+
+            <div class="feature">
+                <h3>🚀 Simple & Easy</h3>
+                <p>
+                    A clean and user-friendly interface built using Flask and HTML.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="developer">
+
+            <h2>Project Information</h2>
+
+            <p>
+                Built using Python, Flask, HTML, and CSS.
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
